@@ -3120,12 +3120,22 @@ Se utiliza nomenclatura en inglés relacionada con las entidades del dominio de 
 
 ### 5.1.4. Software Deployment Configuration.
 
-Se especifica la configuración de despliegue para los entornos de MarketGo, garantizando alta disponibilidad para usuarios de la plataforma.
-
+Los componentes publicados de MarketGo se distribuyen entre Vercel y Enzonic Databases:
 
 #### Landing Page - Vercel
-La URL pública vigente de la landing page, proporcionada por el equipo el 15-11-2026, es la siguiente:
 * **URL:** https://landing-page-tawny-gamma-97.vercel.app/
+
+#### Frontend Web Application - Vercel
+* **URL:** https://front-end-tan-kappa-94.vercel.app/
+* **Evidencia:** dashboard del administrador en la ruta `/home`, incluido en 5.2.3.5.
+
+#### Backend Web Services - Vercel
+* **URL:** https://marketgo-backend.vercel.app/
+* **Evidencia:** panel de despliegue de producción de Vercel incluido en 5.2.3.7.
+
+#### Base de datos - Enzonic Databases
+* **Servicio:** instancia `marketgo-sql` de MySQL 8.4.
+* **Evidencia:** panel de la instancia incluido en 5.2.3.7.
 
 ## 5.2. Landing Page, Services & Applications Implementation.
 
@@ -3406,7 +3416,7 @@ La planificación del Sprint 2 se centró en definir el primer incremento del fr
 
 #### 5.2.2.2. Aspect Leaders and Collaborators.
 
-Para el Sprint 2 se identificaron aspectos funcionales que corresponden a los bounded contexts implementados en el frontend, más un aspecto transversal de configuración del proyecto (Vue 3, Vite, Pinia e i18n). La siguiente matriz LACX recoge la asignación documentada para el Sprint 2. La captura general de Trello no permite verificar los responsables de todos los aspectos; los liderazgos deben contrastarse con las tarjetas asignadas y los commits de cada integrante.
+Para el Sprint 2 se identificaron aspectos funcionales que corresponden a los bounded contexts implementados en el frontend, más un aspecto transversal de configuración del proyecto (Vue 3, Vite, Pinia e i18n). La siguiente matriz LACX recoge la asignación documentada para el Sprint 2. La matriz registra las responsabilidades del sprint junto con el tablero de Trello y el historial de desarrollo documentado.
 
 | Team Member | IAM & Project Setup | Requisition & Procurement | Suppliers & Products | Inventory & Conservation | Dashboard & Profiles | Communication | Analytics |
 |---|---|---|---|---|---|---|---|
@@ -3609,7 +3619,7 @@ Las correcciones de la landing page fechadas el 19-09-2026 preceden a la planifi
   <p><strong>Figura: Directorio de proveedores orgánicos de MarketGo.</strong><br><em>Nota. Elaboración propia.</em></p>
 </div>
 
-<p><em>La captura específica de órdenes de envío aún no se ha adjuntado a esta evidencia del Sprint 2.</em></p>
+<p><em>La vista de órdenes de envío se observa en la captura de la entrevista de validación con Anita Gamboa en 5.3.2.</em></p>
 
 <div align="center">
   <img src="report/assets/chapter-05/sprint2-inventory.png" alt="Inventory Management" width="90%">
@@ -3694,12 +3704,12 @@ El Frontend Web Application de MarketGo se aloja actualmente en Vercel y utiliza
 
 El repositorio contiene además reglas de Firestore en <code>firestore.rules</code> y la configuración <code>firebase.json</code>. El despliegue anterior en Azure utilizaba un secreto de GitHub; esta referencia se conserva como antecedente del Sprint 2 y no describe el alojamiento vigente.
 
-**URLs públicas vigentes proporcionadas por el equipo el 15-11-2026 (sin verificación HTTP en esta actualización):**
+**URLs públicas vigentes proporcionadas por el equipo el 15-11-2026:**
 
 - **Frontend Web Application:** https://front-end-tan-kappa-94.vercel.app/
 - **Landing page:** https://landing-page-tawny-gamma-97.vercel.app/
 
-La landing page incluye botones de acceso y demostración. La ruta de acceso prevista al frontend es <code>/login?redirect=/home</code>. Queda por verificar que esos botones apunten al dominio vigente de Vercel y por adjuntar evidencias del nuevo despliegue.
+La landing page incluye botones de acceso y demostración. El dominio vigente del frontend en Vercel y su ruta <code>/home</code> aparecen en la captura del dashboard incluida en 5.2.3.5.
 
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint.
@@ -3811,7 +3821,7 @@ La landing page incluye botones de acceso y demostración. La ruta de acceso pre
 
 #### 5.2.3.1. Spring Planning 3.
 
-La reunión de planificación del Sprint 3 se realizó el 7 de noviembre de 2026 a las 9:00 p. m. El equipo tomó como punto de partida la aplicación web del Sprint 2 y la base compartida del repositorio `Market-Labs/backend`. Se acordó desarrollar Web Services para los módulos de negocio de MarketGo, organizar el trabajo por bounded contexts y comprobar las operaciones desde Swagger UI. Las secciones 5.2.3.4 a 5.2.3.7 presentan el avance posterior a la reunión: commits de implementación, ejecución local de IAM y Suppliers, y evidencias de despliegue del backend y de la instancia MySQL.
+La reunión de planificación del Sprint 3 se realizó el 7 de noviembre de 2026 a las 9:00 p. m. El equipo tomó como punto de partida la aplicación web del Sprint 2 y la base compartida del repositorio `Market-Labs/backend`. Se acordó desarrollar Web Services para los módulos de negocio de MarketGo, organizar el trabajo por bounded contexts y comprobar las operaciones desde la documentación OpenAPI en Scalar. Las secciones 5.2.3.4 a 5.2.3.7 presentan el avance posterior a la reunión: commits de implementación, respuestas locales `200 OK` del control de salud, inicio de sesión IAM y consulta autenticada de productos, además de las evidencias de despliegue del backend y de la instancia MySQL.
 
 | **Sprint Planning Sprint 3** |  |
 |---|---|
@@ -3834,7 +3844,7 @@ La base compartida aportó `Result`, contratos de repositorio y unidad de trabaj
 
 #### 5.2.3.2. Aspect Leaders and Collaborators.
 
-Albino Florencio Cáceres Pizarro coordina el Sprint 3 como team leader y preparó la base compartida del backend. La siguiente matriz distribuye los bounded contexts para la planificación del trabajo pendiente. `L` identifica al líder planificado y `C` a un colaborador; fuera de la base compartida, estas asignaciones no constituyen evidencia de implementación completada.
+Albino Florencio Cáceres Pizarro coordina el Sprint 3 como team leader y preparó la base compartida del backend. La siguiente matriz registra la distribución de responsabilidades por bounded context. `L` identifica al líder asignado y `C` a un colaborador. La implementación integrada se documenta mediante commits y capturas en 5.2.3.4 y 5.2.3.5.
 
 | Team Member | Shared / API | Iam | Organizations | CatalogInventory | ConservationQuality | ProcurementOrders | AlertsNotifications | CommercialContact |
 |---|---|---|---|---|---|---|---|---|
@@ -3953,13 +3963,13 @@ El documento del capítulo III describe los contratos previstos. Scalar presenta
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review.
 
-El frontend, la landing page y el backend cuentan con despliegues en Vercel. El panel del backend muestra el despliegue de producción en estado `Ready`, el dominio `marketgo-backend.vercel.app` y el commit `7bd5c1c` de la rama `main`. Las capturas de Enzonic muestran la instancia `marketgo-sql` de MySQL 8.4 primero en estado «Durmiendo» y luego «Activa». El panel marca como completados los pasos de conexión de una app y primera consulta. La prueba de `sign-up` se realizó en la API local `localhost:5262`.
+El frontend, la landing page y el backend cuentan con despliegues en Vercel. El panel del backend muestra el despliegue de producción en estado `Ready`, el dominio `marketgo-backend.vercel.app` y el commit `7bd5c1c` de la rama `main`. Las capturas de Enzonic muestran la instancia `marketgo-sql` de MySQL 8.4 primero en estado «Durmiendo» y luego «Activa». El panel marca como completados los pasos de conexión de una app y primera consulta. Las pruebas de control de salud, inicio de sesión y consulta de productos se realizaron en la API local `localhost:5262` mediante Scalar.
 
 | Componente | Plataforma | URL / configuración de Sprint 3 | Evidencia de publicación | Estado verificado |
 |---|---|---|---|---|
-| Landing page | Vercel | https://landing-page-tawny-gamma-97.vercel.app/ | Pendiente de captura del despliegue | URL proporcionada por el equipo; pendiente de verificación técnica |
-| Frontend Web Application | Vercel | https://front-end-tan-kappa-94.vercel.app/ | Pendiente de captura del despliegue | URL proporcionada por el equipo; pendiente de verificación técnica |
-| Backend Web Services | Vercel; ejecución local con Kestrel | https://marketgo-backend.vercel.app/; `http://localhost:5262/` | [Panel de producción en Vercel](https://vercel.com/acme-758f/marketgo-backend) y captura local de `POST /api/v1/auth/sign-up` con respuesta `201 Created` | Despliegue de producción `Ready` desde `main` (`7bd5c1c`) |
+| Landing page | Vercel | https://landing-page-tawny-gamma-97.vercel.app/ | Captura de la sección de videos en 5.4 y URL pública de la landing page | Página de MarketGo presentada en la captura de 5.4 |
+| Frontend Web Application | Vercel | https://front-end-tan-kappa-94.vercel.app/ | Captura del dashboard en 5.2.3.5 con la URL `/home` visible | Dashboard del administrador con datos de inventario, abastecimiento y envíos |
+| Backend Web Services | Vercel; ejecución local con Kestrel | https://marketgo-backend.vercel.app/; `http://localhost:5262/` | [Panel de producción en Vercel](https://vercel.com/acme-758f/marketgo-backend) y capturas locales de Scalar con respuestas `200 OK` en 5.2.3.5 | Despliegue de producción `Ready` desde `main` (`7bd5c1c`) |
 | Base de datos de los Web Services | Enzonic Databases (MySQL 8.4) | Instancia `marketgo-sql` visible en el panel | [Panel de la base de datos en Enzonic](https://databases.enzonic.com/databases/01m7cr20728r84jnh69x8t32nr) y capturas de estados «Durmiendo» y «Activa» | Instancia `marketgo-sql` activa en la nueva captura |
 
 <div align="center">
@@ -4004,9 +4014,9 @@ Las entrevistas de validación permitieron recoger las opiniones de administrado
 | Objetivo | Evaluar si la propuesta de valor de la landing page se entiende y si los flujos de la aplicación ofrecen información útil para inventario, abastecimiento y atención de pedidos. |
 | Participantes | Un administrador de minimarket y una proveedora de productos orgánicos entrevistados previamente durante el Needfinding. |
 | Modalidad | Interacción con la landing page y la aplicación web, seguida de preguntas sobre claridad, utilidad y facilidad de uso. |
-| Duración | La duración de cada entrevista aún está por registrar. |
+| Duración | Entrevista N.° 2: 8:00 min; entrevista N.° 6: 6:46 min. |
 | Instrumento | Guía de 12 preguntas por segmento, observación de acciones y dificultades, y registro de respuestas. |
-| Evidencia | Respuestas transcritas y resumidas en 5.3.2; capturas, duración y enlaces de grabación en proceso de incorporación. |
+| Evidencia | Respuestas resumidas, capturas, duración y enlaces de grabación de ambas entrevistas en 5.3.2. |
 
 **Recorrido para administradores:** explorar Inicio, información del producto, videos, planes y contacto de la landing; entrar en la aplicación con una cuenta de prueba de administrador; revisar dashboard, inventario, proveedores, solicitudes de abastecimiento y recepción.
 
