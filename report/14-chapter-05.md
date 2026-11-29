@@ -1028,6 +1028,116 @@ El frontend, la landing page y el backend cuentan con despliegues en Vercel. El 
 </div>
 
 
+
+### 5.2.4. Sprint 4
+
+#### 5.2.4.1. Spring Planning 4.
+
+La reunión de planificación del Sprint 4 está programada para el 29 de noviembre de 2026 a las 9:00 p. m. por videollamada. El sprint se centra en las correcciones recientes del backend y frontend y en las pruebas de rendimiento realizadas durante esta semana. Se conserva la estructura de seguimiento del Sprint 3.
+
+| **Sprint Planning Sprint 4** |  |
+|---|---|
+| **Sprint Planning Background** |  |
+| Date | 29 de noviembre de 2026 |
+| Time | 9:00 p. m. (hora de Lima) |
+| Location | Videollamada |
+| Prepared By | Albino Florencio Cáceres Pizarro, team leader |
+| Equipo considerado para la planificación | Albino Florencio Cáceres Pizarro<br>Matias Daniel Huaranga Romero<br>Winnie Lisbeth Merino Ordinola<br>Andre Sebastian Quispe Almonacid<br>Alexis Calin Torres Huaman |
+| Sprint 3 Review Summary | El Sprint 3 integró los bounded contexts del backend y documentó en Scalar respuestas `200 OK` de salud, inicio de sesión y consulta de productos. También se registraron el frontend en Vercel y la instancia MySQL de Enzonic. |
+| Sprint 3 Retrospective Summary | Los cambios del 27 y 28 de noviembre se concentraron en usuarios y roles, contactos de clientes, catálogo, alertas, fechas de vencimiento y presentación de reportes. |
+| **Sprint Goal & Technical Stories** |  |
+| **Sprint 4 Goal** | Consolidar las correcciones finales del backend y frontend y documentar las pruebas de rendimiento realizadas durante la semana. |
+| Technical Stories seleccionadas | Se continúa el trabajo sobre los módulos del Sprint 3; las correcciones registradas no se presentan como nuevas historias `TS-*`. |
+| Story Points de Technical Stories | No se duplican los 27 Story Points registrados para Sprint 3. No se asigna una nueva estimación a las correcciones en esta plantilla. |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators.
+
+Se conserva la matriz de responsables por bounded context empleada en Sprint 3 para organizar la revisión de las correcciones. `L` identifica al líder del aspecto y `C` a un colaborador.
+
+| Team Member | Shared / API | Iam | Organizations | CatalogInventory | ConservationQuality | ProcurementOrders | AlertsNotifications | CommercialContact |
+|---|---|---|---|---|---|---|---|---|
+| Cáceres Pizarro, Albino Florencio | L | L | C | C | C | C | C | C |
+| Huaranga Romero, Matias Daniel | C | C | L | C | C | C | C | L |
+| Merino Ordinola, Winnie Lisbeth | C | C | C | C | C | L | C | C |
+| Quispe Almonacid, Andre Sebastian | C | C | C | L | L | C | C | C |
+| Torres Huaman, Alexis Calin | C | C | C | C | C | C | L | C |
+
+#### 5.2.4.3. Sprint Backlog 4.
+
+El backlog del Sprint 4 reúne las correcciones finales registradas en los repositorios de backend y frontend y la documentación de las pruebas de rendimiento de esta semana. Se mantiene el formato de la tabla del Sprint 3 sin crear nuevas historias técnicas ni sumar nuevamente sus puntos.
+
+<!-- sprint4-backlog-image: insertar aquí la captura del tablero Sprint 4 proporcionada por el equipo -->
+
+| Technical Story | Story Points | Alcance técnico planificado | Responsable(s) propuesto(s) según matriz LACX |
+|---|---:|---|---|
+| Ajuste IAM (sin TS nueva) | — | Gestión de miembros de una organización y visualización de su rol de acceso. | Albino Florencio Cáceres Pizarro |
+| Ajuste Profiles (sin TS nueva) | — | Desactivación de contactos de clientes y tratamiento de contactos inactivos. | Matias Daniel Huaranga Romero |
+| Ajuste CatalogInventory (sin TS nueva) | — | Códigos de categoría, distinción de lotes y fechas de vencimiento en productos. | Andre Sebastian Quispe Almonacid |
+| Ajuste AlertsNotifications (sin TS nueva) | — | Alertas por vencimiento de inventario y advertencias de stock. | Alexis Calin Torres Huaman |
+| Ajuste Analytics (sin TS nueva) | — | Presentación de las columnas en el reporte PDF. | Equipo MarketLabs |
+| Pruebas de rendimiento (sin TS nueva) | — | Registrar los resultados de las pruebas realizadas durante la semana. | Equipo MarketLabs |
+| **Total de nuevas Technical Stories** | **—** | **Correcciones de alcance existente, sin duplicar los puntos del Sprint 3.** | **Distribución por aspectos de 5.2.4.2.** |
+
+#### 5.2.4.4. Development Evidence for Sprint Review.
+
+La tabla conserva las columnas del Sprint 3 y registra los commits recientes de los repositorios de backend y frontend relacionados con las correcciones finales. Las horas corresponden al registro local de Git en Lima (UTC-5).
+
+| Repositorio | Rama verificada | Commit Id | Commit Message | Fecha y hora (Lima, UTC-5) | Funcionalidad evidenciada |
+|---|---|---|---|---|---|
+| backend | `main` | [3a6fb11](https://github.com/Market-Labs/backend/commit/3a6fb1131912863985bb7c8e8db149b9386f7b26) | fix(profiles): preserve client contacts when deactivated | 28-11-2026 01:19:20 | Conservación de contactos desactivados y ajuste de su consulta. |
+| backend | `main` | [b5c26b5](https://github.com/Market-Labs/backend/commit/b5c26b52a7336153e8b9d9467955008c4ec6d17c) | feat(iam): manage organization members and roles | 27-11-2026 18:54:02 | Gestión de miembros y roles de la organización. |
+| front-end | `main` | [0dfc7a4](https://github.com/Market-Labs/front-end/commit/0dfc7a4f73317f78a0aff446693dd92c1115f990) | feat(products): show expiration dates on product cards | 28-11-2026 02:40:09 | Fechas de vencimiento en las tarjetas de productos. |
+| front-end | `main` | [097f098](https://github.com/Market-Labs/front-end/commit/097f098f283ff19c58879795f3dcbb07d530c02f) | fix(alerts): show inventory expiration and stock warnings | 28-11-2026 02:34:47 | Alertas por vencimiento y advertencias de stock. |
+| front-end | `main` | [4fe506c](https://github.com/Market-Labs/front-end/commit/4fe506c94793d3a01090d94d42cc0bdda60d7a93) | fix(catalog): display category codes and distinguish inventory lots | 28-11-2026 02:16:24 | Códigos de categoría y distinción de lotes. |
+| front-end | `main` | [2cdf084](https://github.com/Market-Labs/front-end/commit/2cdf08413e6cfa9223d6ab7d3b1c899f9a237c21) | fix(analytics): prevent cropped PDF report columns | 28-11-2026 01:28:39 | Ajuste del ancho de columnas del reporte PDF. |
+| front-end | `main` | [13205af](https://github.com/Market-Labs/front-end/commit/13205afdff5b19f6f2d6da0572edc414e592fd08) | fix: clarify deactivation and hide inactive clients | 28-11-2026 01:19:09 | Mensajes de desactivación y ocultamiento de clientes inactivos. |
+| front-end | `main` | [3b0c6b3](https://github.com/Market-Labs/front-end/commit/3b0c6b3411e4526d1e57f2274e20b7854b88dab9) | fix(iam): show account access role in sidebar | 27-11-2026 18:58:32 | Visualización del rol de acceso en la barra lateral. |
+| front-end | `main` | [2e046a7](https://github.com/Market-Labs/front-end/commit/2e046a7438ae0fe0721c7d4341b41024ba4aad1d) | feat(iam): enable organization user management | 27-11-2026 18:54:05 | Administración de usuarios de la organización desde la interfaz. |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review.
+
+La revisión de ejecución del Sprint 4 se organiza en los mismos escenarios y columnas del Sprint 3. Los commits de 5.2.4.4 registran los ajustes; las capturas de ejecución y los resultados numéricos de rendimiento se incorporarán con las evidencias del equipo.
+
+| Escenario | Resultado esperado | Resultado observado | Evidencia |
+|---|---|---|---|
+| Gestión de usuarios y roles | Mostrar el rol de acceso y permitir administrar miembros de la organización. | Cambios registrados en backend y frontend el 27 de noviembre. | Commits de IAM en 5.2.4.4 |
+| Contactos de clientes | Desactivar contactos sin perder su registro y ocultar los inactivos en la vista principal. | Cambios registrados en backend y frontend el 28 de noviembre. | Commits de Profiles y clientes en 5.2.4.4 |
+| Catálogo, inventario y alertas | Mostrar categorías, lotes, vencimientos y advertencias de stock. | Correcciones registradas en el frontend el 28 de noviembre. | Commits de catálogo, productos y alertas en 5.2.4.4 |
+| Reporte PDF | Presentar las columnas sin recortes. | Corrección registrada en el frontend el 28 de noviembre. | Commit de Analytics en 5.2.4.4 |
+| Pruebas de rendimiento | Registrar la ejecución y los resultados de las pruebas de esta semana. | Pruebas realizadas durante la semana, según el equipo; los resultados se documentarán con las capturas. | Capturas de rendimiento facilitadas por el equipo |
+
+<!-- sprint4-execution-images: insertar aquí las capturas de ejecución y rendimiento -->
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review.
+
+Los cambios del backend amplían la gestión de usuarios de IAM y ajustan la desactivación de contactos en Profiles. Se conserva el formato de documentación de servicios del Sprint 3. Las respuestas indicadas a continuación corresponden al comportamiento definido en los controladores; las capturas de ejecución del Sprint 4 se agregarán con la evidencia del equipo.
+
+| Servicio documentado | Método y ruta visibles | Autorización y datos | Respuesta y error verificados | Enlace o captura de documentación |
+|---|---|---|---|---|
+| IAM: miembros | `POST /api/v1/users/members` y `PATCH /api/v1/users/members/{id}` | Solicitudes autenticadas; rol `owner` o `administrator`. Creación con nombre, correo, contraseña y nivel de acceso; actualización con nivel y estado. | En código: `201 Created` al crear, `200 OK` al actualizar; `403` sin rol autorizado. | Commits de IAM en 5.2.4.4 |
+| Profiles: contactos | `GET /api/v1/suppliers/{organizationId}/clients` y `POST /api/v1/suppliers/{organizationId}/clients/{id}/deactivate` | Solicitudes autenticadas de la organización proveedora. | En código: `200 OK` al listar contactos activos y `204 No Content` al desactivar. | Commit de Profiles en 5.2.4.4 |
+| Servicio de integración frontend | Gestión de usuarios, contactos, catálogo y alertas mediante la aplicación web. | Sesión y organización asociadas al usuario. | Los cambios de interfaz se registran en los commits del frontend. | Commits del frontend en 5.2.4.4 |
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review.
+
+El Sprint 4 utiliza los mismos entornos publicados de MarketGo. La tabla mantiene el formato del Sprint 3 y relaciona cada componente con las correcciones que se revisan.
+
+| Componente | Plataforma | URL / configuración de Sprint 4 | Evidencia de publicación | Estado verificado |
+|---|---|---|---|---|
+| Landing page | Vercel | https://landing-page-tawny-gamma-97.vercel.app/ | Captura y enlace en 5.4 | URL documentada en 5.1.4 |
+| Frontend Web Application | Vercel | https://front-end-tan-kappa-94.vercel.app/ | Captura del dashboard en 5.2.3.5; commits de correcciones en 5.2.4.4 | Frontend publicado en Vercel |
+| Backend Web Services | Vercel; ejecución local con Kestrel | https://marketgo-backend.vercel.app/; `http://localhost:5262/` | Panel de Vercel en 5.2.3.7; commits de IAM y Profiles en 5.2.4.4 | Backend publicado en Vercel |
+| Base de datos de los Web Services | Enzonic Databases (MySQL 8.4) | Instancia `marketgo-sql` | Capturas del panel en 5.2.3.7 | Instancia activa en la evidencia del Sprint 3 |
+
+<!-- sprint4-deployment-images: insertar aquí las capturas actualizadas del despliegue, si el equipo las proporciona -->
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint.
+
+Los commits de backend y frontend de 5.2.4.4 registran las correcciones recientes que se revisarán en el Sprint 4. Las capturas de GitHub Insights y Contributors se colocarán aquí con el mismo formato de figuras usado en 5.2.3.8.
+
+<!-- sprint4-insights-image: insertar aquí la captura de GitHub Insights -->
+<!-- sprint4-contributors-image: insertar aquí la captura de GitHub Contributors -->
+
 ## 5.3. Validation Interviews.
 
 Las entrevistas de validación permitieron recoger las opiniones de administradores de minimarkets y proveedores de productos orgánicos después de interactuar con la landing page y la aplicación web de MarketGo. Sus respuestas se resumen en 5.3.2. La evaluación heurística de la interfaz se documenta por separado en 5.3.3, con el formato indicado en el statement del proyecto.
