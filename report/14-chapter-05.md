@@ -1434,8 +1434,28 @@ La landing page de MarketGo presenta los videos **About the Team** y **About the
 
 <p style="overflow-wrap:anywhere;word-break:break-all;"><strong>Enlace en Microsoft Stream:</strong><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh">https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh</a></p>
 
+**Enlace en YouTube (landing page):** [https://youtu.be/LbMoNAv3fP4](https://youtu.be/LbMoNAv3fP4).
+
+**Duración:** 13:16.
+
+El video presenta a los integrantes de MarketLabs y resume su participación en el desarrollo de MarketGo. La secuencia de intervenciones es la siguiente:
+
+| Integrante | Inicio | Fin |
+|---|---|---|
+| Albino | 00:00:05 | 00:04:01 |
+| Andrés | 00:04:01 | 00:06:57 |
+| Matias | 00:06:57 | 00:08:09 |
+| Alexis | 00:08:10 | 00:09:07 |
+| Winnie | 00:09:08 | 00:13:15 |
+
 **About the Product**
 
 <div align="center"><img src="assets/chapter-05/about-the-product-video.png" alt="Portada del video About the Product de MarketGo" width="75%"><br><em>Figura: Portada del video About the Product.</em></div>
 
 <p style="overflow-wrap:anywhere;word-break:break-all;"><strong>Enlace en Microsoft Stream:</strong><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQAnkuVYq3raQ7O2w6aiAtxpAcbgA0GyebgBZ3PAFG-iGjM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BmiGnH">https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQAnkuVYq3raQ7O2w6aiAtxpAcbgA0GyebgBZ3PAFG-iGjM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BmiGnH</a></p>
+
+**Enlace en YouTube (landing page):** [https://youtu.be/D0y_F9tcJrs](https://youtu.be/D0y_F9tcJrs).
+
+**Duración:** 2:17.
+
+**Testimonio de validación (síntesis, no cita textual):** Anita Gamboa consideró útil MarketGo para coordinar pedidos y reducir las verificaciones repetidas entre Excel y WhatsApp, siempre que la información se mantenga actualizada (entrevista N.° 6, apartado 5.3.2).
