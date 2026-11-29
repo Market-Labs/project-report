@@ -1196,11 +1196,11 @@ Las entrevistas de validación permitieron recoger las opiniones de administrado
 | Elemento | Diseño de la validación |
 |---|---|
 | Objetivo | Evaluar si la propuesta de valor de la landing page se entiende y si los flujos de la aplicación ofrecen información útil para inventario, abastecimiento y atención de pedidos. |
-| Participantes | Un administrador de minimarket y una proveedora de productos orgánicos entrevistados previamente durante el Needfinding. |
+| Participantes | Dos administradores de minimarket y tres proveedores de productos orgánicos entrevistados previamente durante el Needfinding. |
 | Modalidad | Interacción con la landing page y la aplicación web, seguida de preguntas sobre claridad, utilidad y facilidad de uso. |
-| Duración | Entrevista N.° 2: 8:00 min; entrevista N.° 6: 6:46 min. |
+| Duración | Entrevista N.° 1: 7:17 min; N.° 2: 8:00 min; N.° 4 y N.° 5: pendiente de registrar; N.° 6: 6:46 min. |
 | Instrumento | Guía de 12 preguntas por segmento, observación de acciones y dificultades, y registro de respuestas. |
-| Evidencia | Respuestas resumidas, capturas, duración y enlaces de grabación de ambas entrevistas en 5.3.2. |
+| Evidencia | Respuestas resumidas, capturas y enlaces de grabación de las cinco entrevistas en 5.3.2. |
 
 **Recorrido para administradores:** explorar Inicio, información del producto, videos, planes y contacto de la landing; entrar en la aplicación con una cuenta de prueba de administrador; revisar dashboard, inventario, proveedores, solicitudes de abastecimiento y recepción.
 
@@ -1239,7 +1239,21 @@ Las entrevistas de validación permitieron recoger las opiniones de administrado
 
 ### 5.3.2. Registro de Entrevistas.
 
-Se registran dos entrevistas de validación realizadas con participantes del Needfinding (apartado 2.2.2) el 9 de noviembre de 2026. Los resúmenes siguientes sintetizan sus respuestas. Los números originales de las entrevistas se mantienen para identificar las grabaciones y capturas correspondientes.
+Se registran cinco entrevistas de validación realizadas con participantes del Needfinding (apartado 2.2.2) el 9 de noviembre de 2026. Los resúmenes siguientes sintetizan sus respuestas. Los números originales de las entrevistas se mantienen para identificar las grabaciones y capturas correspondientes.
+
+<table style="width:100%; border-collapse:collapse;" border="1">
+  <tbody>
+    <tr><td colspan="4" align="center"><strong>Entrevista N.° 1</strong></td></tr>
+    <tr><td colspan="4" align="center"><img src="assets/chapter-05/validation-interview-01-rodrigo-guevara.png" alt="Captura de la entrevista de validación con Rodrigo Guevara" width="40%"></td></tr>
+    <tr><td colspan="2" align="center"><strong>Información del entrevistado</strong></td><td colspan="2" align="center"><strong>Contexto de validación</strong></td></tr>
+    <tr><td><strong>Nombre completo</strong></td><td>Rodrigo Guevara</td><td><strong>Segmento objetivo</strong></td><td>Administrador de minimarket</td></tr>
+    <tr><td><strong>Edad</strong></td><td>26 años</td><td><strong>Producto validado</strong></td><td>Landing page y Frontend Web Application de MarketGo</td></tr>
+    <tr><td><strong>Ubicación</strong></td><td>José Leonardo Ortiz, Chiclayo, Lambayeque</td><td><strong>Duración</strong></td><td>7 min 17 s (00:07:17)</td></tr>
+    <tr><td><strong>Cargo</strong></td><td>Administrador general</td><td><strong>Fecha</strong></td><td>9 de noviembre de 2026</td></tr>
+    <tr><td colspan="4"><strong>URL de grabación:</strong> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g152_upc_edu_pe/IQBMeKKBPStQTLnZa0tYsur2AVNLA_lj9zCQaGlynYErxkA?e=7EjUeM">Ver entrevista en SharePoint</a></td></tr>
+    <tr><td colspan="4"><strong>Resumen de la entrevista</strong><br><br>Rodrigo comprendió la propuesta de centralizar inventario y pedidos y encontró claro el acceso desde la landing page. Los videos, el dashboard, la información de lotes y vencimientos, el directorio de proveedores y el seguimiento de solicitudes le resultaron útiles para reducir las revisiones manuales y la dispersión entre Excel, POS, libreta y WhatsApp. Señaló que convendría explicar mejor qué funciones incluye cada plan, mostrar cómo registrar un producto, añadir la fecha de ingreso de cada lote y ordenar las alertas por prioridad. También pidió acceso directo desde los indicadores, tiempos de entrega de proveedores y avisos cuando cambie el estado de una solicitud. Le tomó tiempo distinguir entre solicitudes y envíos; indicó que usaría la plataforma para gestionar inventario y abastecimiento.</td></tr>
+  </tbody>
+</table>
 
 <table style="width:100%; border-collapse:collapse;" border="1">
   <tbody>
@@ -1254,6 +1268,34 @@ Se registran dos entrevistas de validación realizadas con participantes del Nee
     <tr><td colspan="4"><strong>URL de grabación:</strong> https://youtu.be/yIRWC9GHges</td></tr>
     <tr><td colspan="4"><strong>URL de grabación:</strong> https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231e504_upc_edu_pe/IQDZBOmLa_eIR4mQ4dPi7ROaAcEHAY0buLgJNTCoFkZAWvA?e=fQLSqG&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</td></tr>
     <tr><td colspan="4"><strong>Resumen de la entrevista</strong><br><br>Roly identificó la utilidad de MarketGo para controlar productos perecibles, existencias y pedidos. Valoró la lectura rápida del dashboard, los lotes y vencimientos, las alertas y el estado de las solicitudes; consideró especialmente importante recibir avisos de conservación y vencimiento en el celular. Solicitó mayor claridad sobre los límites de cada plan y demostraciones de uso móvil. Propuso mostrar condiciones de conservación junto al lote, destacar productos próximos a vencer, informar precios, disponibilidad y tiempos de entrega de proveedores, y contemplar recepciones parciales y correcciones de cantidades. Consideraría usar la aplicación si mantiene una experiencia cómoda desde el teléfono y reduce el trabajo manual con Excel y WhatsApp.</td></tr>
+  </tbody>
+</table>
+
+<table style="width:100%; border-collapse:collapse;" border="1">
+  <tbody>
+    <tr><td colspan="4" align="center"><strong>Entrevista N.° 4</strong></td></tr>
+    <tr><td colspan="4" align="center"><img src="assets/chapter-05/validation-interview-04-alvaro-chojaga.png" alt="Captura de la entrevista de validación con Álvaro Chojaga" height="350"></td></tr>
+    <tr><td colspan="2" align="center"><strong>Información del entrevistado</strong></td><td colspan="2" align="center"><strong>Contexto de validación</strong></td></tr>
+    <tr><td><strong>Nombre completo</strong></td><td>Álvaro Chojaga</td><td><strong>Segmento objetivo</strong></td><td>Proveedor de productos orgánicos</td></tr>
+    <tr><td><strong>Edad</strong></td><td>54 años</td><td><strong>Producto validado</strong></td><td>Landing page y Frontend Web Application de MarketGo</td></tr>
+    <tr><td><strong>Ubicación</strong></td><td>Miraflores, Lima</td><td><strong>Duración</strong></td><td>Pendiente de registrar</td></tr>
+    <tr><td><strong>Cargo</strong></td><td>Administrador / jefe de operaciones y ventas</td><td><strong>Fecha</strong></td><td>9 de noviembre de 2026</td></tr>
+    <tr><td colspan="4"><strong>URL de grabación:</strong> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410746_upc_edu_pe/IQBPvQdsBRwmSY7N9jPvpshZARxK5EWr7ILNoehd8psQcR8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&amp;e=WJj9sa">Ver entrevista en SharePoint</a></td></tr>
+    <tr><td colspan="4"><strong>Resumen de la entrevista</strong><br><br>Álvaro comprendió que MarketGo permite organizar el catálogo y coordinar solicitudes de minimarkets, funciones que hoy gestiona con Excel y WhatsApp. Le resultaron claros el acceso, el dashboard, el catálogo, la consulta de stock y las acciones principales de las solicitudes. Pidió un video del flujo completo, límites de productos y clientes por plan, actualización sencilla de precios y cantidades, y avisos cuando el stock no alcance. Para coordinar entregas sugirió registrar la fecha solicitada, el destino y observaciones de transporte. También pidió confirmar antes de rechazar, registrar el motivo del rechazo y explicar mejor la diferencia entre solicitud aceptada y orden de envío. Consideraría utilizar la plataforma para ordenar sus operaciones.</td></tr>
+  </tbody>
+</table>
+
+<table style="width:100%; border-collapse:collapse;" border="1">
+  <tbody>
+    <tr><td colspan="4" align="center"><strong>Entrevista N.° 5</strong></td></tr>
+    <tr><td colspan="4" align="center"><img src="assets/chapter-05/validation-interview-05-luz-rojas.png" alt="Captura de la entrevista de validación con Luz Rojas" height="350"></td></tr>
+    <tr><td colspan="2" align="center"><strong>Información del entrevistado</strong></td><td colspan="2" align="center"><strong>Contexto de validación</strong></td></tr>
+    <tr><td><strong>Nombre completo</strong></td><td>Luz Rojas</td><td><strong>Segmento objetivo</strong></td><td>Proveedora de productos orgánicos</td></tr>
+    <tr><td><strong>Edad</strong></td><td>47 años</td><td><strong>Producto validado</strong></td><td>Landing page y Frontend Web Application de MarketGo</td></tr>
+    <tr><td><strong>Ubicación</strong></td><td>Miraflores, Lima</td><td><strong>Duración</strong></td><td>Pendiente de registrar</td></tr>
+    <tr><td><strong>Cargo</strong></td><td>Comerciante / mayorista de productos orgánicos</td><td><strong>Fecha</strong></td><td>9 de noviembre de 2026</td></tr>
+    <tr><td colspan="4"><strong>URL de grabación:</strong> <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410746_upc_edu_pe/IQBFDwE7yqgaRo1_2JwWRSHjAYcQCjsYV4pH2C1fpAXihos?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=hHAmCR">Ver entrevista en SharePoint</a></td></tr>
+    <tr><td colspan="4"><strong>Resumen de la entrevista</strong><br><br>Luz entendió la utilidad de organizar productos y pedidos en MarketGo y valoró poder consultar solicitudes sin depender de conversaciones de WhatsApp. Consideró claros el acceso, el dashboard, el catálogo, el inventario y las acciones de aceptar o rechazar, especialmente para trabajar desde el teléfono. Solicitó ejemplos breves para explicar los planes, acceso móvil visible, identificación de pedidos recientes y edición rápida de precios. Propuso resumir cantidades antes de confirmar solicitudes, explicar el motivo de un rechazo y mostrar dirección y teléfono de contacto para el despacho. Tuvo dudas sobre cómo modificar una orden cuando cambia la cantidad pedida; indicó que usaría la aplicación si puede gestionar esas operaciones fácilmente desde el celular.</td></tr>
   </tbody>
 </table>
 
