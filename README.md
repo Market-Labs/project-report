@@ -286,6 +286,7 @@ Para TB2 se registra la vista Pulse del repositorio y la gráfica de contribuido
 
 - [Conclusiones](https://github.com/Market-Labs/project-report/blob/main/report/15-chapter-06.md#conclusiones)
   - [Conclusiones y recomendaciones.](https://github.com/Market-Labs/project-report/blob/main/report/15-chapter-06.md#conclusiones-y-recomendaciones)
+  - [Video About-the-Team](https://github.com/Market-Labs/project-report/blob/main/report/15-chapter-06.md#video-about-the-team)
 
 - [Bibliografía](https://github.com/Market-Labs/project-report/blob/main/report/front-matter/99-bibliography.md)
 - [Anexos](https://github.com/Market-Labs/project-report/blob/main/report/annexes/anex-a-raw-data.md)
@@ -4085,7 +4086,8 @@ La reunión de planificación del Sprint 4 está programada para el 29 de noviem
 | **Sprint Goal & Technical Stories** |  |
 | **Sprint 4 Goal** | Consolidar las correcciones finales del backend y frontend y documentar las pruebas de funcionamiento realizadas durante la semana. |
 | Technical Stories seleccionadas | Se continúa el trabajo sobre los módulos del Sprint 3; las correcciones registradas no se presentan como nuevas historias `TS-*`. |
-| Story Points de Technical Stories | No se duplican los 27 Story Points registrados para Sprint 3. No se asigna una nueva estimación a las correcciones en esta plantilla. |
+| Sprint 4 Velocity | 15 Story Points completados en las seis tareas de corrección y pruebas de funcionamiento. |
+| Sum of Story Points | 15 Story Points (T032–T037). Corresponden solo al trabajo de Sprint 4 y no duplican los 27 puntos de las Technical Stories del Sprint 3. |
 
 #### 5.2.4.2. Aspect Leaders and Collaborators.
 
@@ -4103,20 +4105,24 @@ Se conserva la matriz de responsables por bounded context empleada en Sprint 3 p
 
 La captura del tablero Sprint Backlog 4 muestra siete tarjetas en Stories, seis tareas en Done y las columnas To-Do, In-Process, To-Review y To-Fix sin tarjetas. El backlog reúne las correcciones finales y las pruebas de funcionamiento; se conserva el formato de la tabla del Sprint 3 sin duplicar sus puntos.
 
+**Tablero de Trello (Sprint 4):** [https://trello.com/b/ZSzQLGXd](https://trello.com/b/ZSzQLGXd).
+
 <div align="center">
   <img src="report/assets/chapter-05/sprint4-trello-backlog.png" alt="Tablero Trello Sprint Backlog 4 con siete tarjetas Stories y seis tareas Done" width="100%">
   <p><strong>Figura: Tablero Sprint Backlog 4 de MarketGo.</strong><br><em>Se observan la meta del sprint, siete tarjetas en Stories y seis tareas en Done.</em></p>
 </div>
 
-| Technical Story | Story Points | Alcance técnico planificado | Responsable(s) propuesto(s) según matriz LACX |
-|---|---:|---|---|
-| Ajuste IAM (sin TS nueva) | — | Gestión de miembros de una organización y visualización de su rol de acceso. | Albino Florencio Cáceres Pizarro |
-| Ajuste Profiles (sin TS nueva) | — | Desactivación de contactos de clientes y tratamiento de contactos inactivos. | Matias Daniel Huaranga Romero |
-| Ajuste CatalogInventory (sin TS nueva) | — | Códigos de categoría, distinción de lotes y fechas de vencimiento en productos. | Andre Sebastian Quispe Almonacid |
-| Ajuste AlertsNotifications (sin TS nueva) | — | Alertas por vencimiento de inventario y advertencias de stock. | Alexis Calin Torres Huaman |
-| Ajuste Analytics (sin TS nueva) | — | Presentación de las columnas en el reporte PDF. | Equipo MarketLabs |
-| Pruebas de funcionamiento (sin TS nueva) | — | Comprobar inicio de sesión, consultas del administrador y exportaciones de inventario. | Equipo MarketLabs |
-| **Total de nuevas Technical Stories** | **—** | **Correcciones de alcance existente, sin duplicar los puntos del Sprint 3.** | **Distribución por aspectos de 5.2.4.2.** |
+Las seis tarjetas de trabajo están en **Done** en el tablero público. No se crearon nuevas User Stories ni Technical Stories: cada tarea corresponde a un ajuste del alcance existente. Los Story Points y la estimación en horas del Sprint 4 se registran en la tabla siguiente.
+
+| Story ID | Story Title / alcance | Task ID | Task Title | Task Description | Story Points | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---:|---:|---|---|
+| Sin US/TS nueva | Ajuste IAM | [T032](https://trello.com/c/Ym6NzNpZ) | Corregir gestión de miembros y roles IAM | Gestionar miembros de la organización y mostrar el rol de acceso. | 3 | 6 h | Albino Florencio Cáceres Pizarro | Done |
+| Sin US/TS nueva | Ajuste Profiles | [T033](https://trello.com/c/aV6NJD0s) | Corregir desactivación de contactos de clientes | Conservar el registro de contactos desactivados y ocultarlos en la vista principal. | 2 | 4 h | Matias Daniel Huaranga Romero | Done |
+| Sin US/TS nueva | Ajuste CatalogInventory | [T034](https://trello.com/c/tRKSrJQK) | Corregir categorías, lotes y vencimientos | Mostrar códigos de categoría, distinguir lotes y presentar fechas de vencimiento. | 3 | 6 h | Andre Sebastian Quispe Almonacid | Done |
+| Sin US/TS nueva | Ajuste AlertsNotifications | [T035](https://trello.com/c/9vv90SWF) | Mostrar alertas por vencimiento y stock | Presentar avisos de vencimiento y advertencias de stock en la interfaz. | 2 | 4 h | Alexis Calin Torres Huaman | Done |
+| Sin US/TS nueva | Ajuste Analytics | [T036](https://trello.com/c/VAAC1g6U) | Evitar recorte de columnas en reporte PDF | Ajustar la presentación del reporte PDF para que sus columnas no se corten. | 2 | 4 h | Andre Sebastian Quispe Almonacid | Done |
+| Sin US/TS nueva | Pruebas de funcionamiento | [T037](https://trello.com/c/MTgWCtND) | Documentar resultados de pruebas de funcionamiento | Registrar inicio de sesión, consultas del administrador y exportaciones PDF y Excel. | 3 | 6 h | Alexis Calin Torres Huaman | Done |
+| **Total** | **Seis tareas del Sprint 4** | **T032–T037** |  |  | **15** | **30 h estimadas** |  | **6 Done** |
 
 #### 5.2.4.4. Development Evidence for Sprint Review.
 
@@ -4150,6 +4156,13 @@ La revisión de ejecución del Sprint 4 conserva las columnas del Sprint 3. En S
 | Inicio de sesión IAM | Autenticar al administrador de minimarket. | `POST /api/v1/auth/sign-in` respondió `200 OK` con los datos de la cuenta. | Captura de Scalar incluida debajo |
 | Exportación de inventario | Generar archivos PDF y Excel con los datos de inventario. | La captura muestra el reporte PDF y la hoja Excel con productos, categorías, lotes y stock. | Captura de ambas exportaciones incluida debajo |
 | Pruebas de funcionamiento | Comprobar acceso, consultas del administrador y exportaciones. | Las solicitudes documentadas respondieron `200 OK` y se generaron los archivos PDF y Excel. | Capturas incluidas debajo |
+
+**Video del recorrido por la aplicación:** [About the Product en YouTube](https://youtu.be/D0y_F9tcJrs) (2:17). Es el mismo video enlazado en 5.4; la siguiente captura muestra el Centro de alertas durante la navegación por el frontend.
+
+<div align="center">
+  <img src="report/assets/chapter-05/sprint4-about-product-alerts-video.png" alt="Fotograma del video About the Product con el Centro de alertas de MarketGo" width="90%">
+  <p><strong>Figura: Recorrido por el Centro de alertas en About the Product.</strong><br><em>El fotograma muestra la vista de alertas de la aplicación web publicada.</em></p>
+</div>
 
 <div align="center">
   <img src="report/assets/chapter-05/sprint4-scalar-dashboard-admin.png" alt="Scalar: Dashboard de minimarket con respuesta 200 OK para la cuenta administradora" width="90%">
@@ -4503,29 +4516,9 @@ La figura del Centro de alertas incluida en el problema #4 también muestra los 
 
 ## 5.4. Video About-the-Product.
 
-La landing page de MarketGo presenta los videos **About the Team** y **About the Product**. El primero presenta a los integrantes de MarketLabs; el segundo muestra el funcionamiento de la plataforma, incluido el inventario, los lotes, la conservación y el abastecimiento.
+La landing page de MarketGo presenta los videos **About the Team** y **About the Product**. Esta sección documenta el video del producto, que muestra el funcionamiento de la plataforma, incluido el inventario, los lotes, la conservación y el abastecimiento. El video del equipo se documenta en Conclusiones.
 
 <div align="center"><img src="report/assets/chapter-05/about-the-product-and-team.png" alt="Sección de videos About the Team y About the Product en la landing page de MarketGo" width="90%"><br><em>Figura: Videos About the Team y About the Product publicados en la landing page de MarketGo.</em></div>
-
-**About the Team**
-
-<div align="center"><img src="report/assets/chapter-05/about-the-team-video.png" alt="Portada del video About the Team de MarketGo" width="75%"><br><em>Figura: Portada del video About the Team.</em></div>
-
-<p style="overflow-wrap:anywhere;word-break:break-all;"><strong>Enlace en Microsoft Stream:</strong><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh">https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh</a></p>
-
-**Enlace en YouTube (landing page):** [https://youtu.be/LbMoNAv3fP4](https://youtu.be/LbMoNAv3fP4).
-
-**Duración:** 13:16.
-
-El video presenta a los integrantes de MarketLabs y resume su participación en el desarrollo de MarketGo. La secuencia de intervenciones es la siguiente:
-
-| Integrante | Inicio | Fin |
-|---|---|---|
-| Albino | 00:00:05 | 00:04:01 |
-| Andrés | 00:04:01 | 00:06:57 |
-| Matias | 00:06:57 | 00:08:09 |
-| Alexis | 00:08:10 | 00:09:07 |
-| Winnie | 00:09:08 | 00:13:15 |
 
 **About the Product**
 
@@ -4596,6 +4589,28 @@ El video presenta a los integrantes de MarketLabs y resume su participación en 
 7. Probar los flujos completos entre frontend, API y base de datos. Empezar por registro e inicio de sesión, creación de proveedores, inventario y seguimiento de pedidos, incluyendo los permisos de cada rol y los mensajes cuando ocurre un error.
 
 8. Aplicar las mejoras encontradas en las entrevistas y la evaluación heurística. Aclarar las diferencias entre planes, facilitar el filtro de productos disponibles, advertir cuando una solicitud supera el stock y unificar las fechas y mensajes que ve cada usuario.
+
+## Video About-the-Team
+
+**About the Team**
+
+<div align="center"><img src="report/assets/chapter-05/about-the-team-video.png" alt="Portada del video About the Team de MarketGo" width="75%"><br><em>Figura: Portada del video About the Team.</em></div>
+
+<p style="overflow-wrap:anywhere;word-break:break-all;"><strong>Enlace en Microsoft Stream:</strong><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh">https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh</a></p>
+
+**Enlace en YouTube (landing page):** [https://youtu.be/LbMoNAv3fP4](https://youtu.be/LbMoNAv3fP4).
+
+**Duración:** 13:16.
+
+El video presenta a los integrantes de MarketLabs y resume su participación en el desarrollo de MarketGo. La secuencia de intervenciones es la siguiente:
+
+| Integrante | Inicio | Fin |
+|---|---|---|
+| Albino | 00:00:05 | 00:04:01 |
+| Andrés | 00:04:01 | 00:06:57 |
+| Matias | 00:06:57 | 00:08:09 |
+| Alexis | 00:08:10 | 00:09:07 |
+| Winnie | 00:09:08 | 00:13:15 |
 
 ---
 
