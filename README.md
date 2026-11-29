@@ -4103,13 +4103,13 @@ Se conserva la matriz de responsables por bounded context empleada en Sprint 3 p
 
 #### 5.2.4.3. Sprint Backlog 4.
 
-La captura del tablero Sprint Backlog 4 muestra siete tarjetas en Stories, seis tareas en Done y las columnas To-Do, In-Process, To-Review y To-Fix sin tarjetas. El backlog reúne las correcciones finales y las pruebas de funcionamiento; se conserva el formato de la tabla del Sprint 3 sin duplicar sus puntos.
+La captura actualizada del tablero Sprint Backlog 4 muestra cero tarjetas en Stories, seis tareas en Done y las columnas To-Do, In-Process, To-Review y To-Fix sin tarjetas. El backlog reúne las correcciones finales y las pruebas de funcionamiento; se conserva el formato de la tabla del Sprint 3 sin duplicar sus puntos.
 
 **Tablero de Trello (Sprint 4):** [https://trello.com/b/ZSzQLGXd](https://trello.com/b/ZSzQLGXd).
 
 <div align="center">
-  <img src="report/assets/chapter-05/sprint4-trello-backlog.png" alt="Tablero Trello Sprint Backlog 4 con siete tarjetas Stories y seis tareas Done" width="100%">
-  <p><strong>Figura: Tablero Sprint Backlog 4 de MarketGo.</strong><br><em>Se observan la meta del sprint, siete tarjetas en Stories y seis tareas en Done.</em></p>
+  <img src="report/assets/chapter-05/sprint4-trello-backlog.png" alt="Tablero Trello Sprint Backlog 4 con Stories vacío y seis tareas en Done" width="100%">
+  <p><strong>Figura: Tablero Sprint Backlog 4 de MarketGo.</strong><br><em>Se observan la meta del sprint, Stories vacío y seis tareas en Done.</em></p>
 </div>
 
 Las seis tarjetas de trabajo están en **Done** en el tablero público. No se crearon nuevas User Stories ni Technical Stories: cada tarea corresponde a un ajuste del alcance existente. Los Story Points y la estimación en horas del Sprint 4 se registran en la tabla siguiente.
