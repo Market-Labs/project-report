@@ -4007,7 +4007,7 @@ El frontend, la landing page y el backend cuentan con despliegues en Vercel. El 
 
 #### 5.2.4.1. Spring Planning 4.
 
-La reunión de planificación del Sprint 4 está programada para el 29 de noviembre de 2026 a las 9:00 p. m. por videollamada. El sprint se centra en las correcciones recientes del backend y frontend y en las pruebas de rendimiento realizadas durante esta semana. Se conserva la estructura de seguimiento del Sprint 3.
+La reunión de planificación del Sprint 4 está programada para el 29 de noviembre de 2026 a las 9:00 p. m. por videollamada. El sprint se centra en las correcciones recientes del backend y frontend y en las pruebas de funcionamiento realizadas durante esta semana. Se conserva la estructura de seguimiento del Sprint 3.
 
 | **Sprint Planning Sprint 4** |  |
 |---|---|
@@ -4020,7 +4020,7 @@ La reunión de planificación del Sprint 4 está programada para el 29 de noviem
 | Sprint 3 Review Summary | El Sprint 3 integró los bounded contexts del backend y documentó en Scalar respuestas `200 OK` de salud, inicio de sesión y consulta de productos. También se registraron el frontend en Vercel y la instancia MySQL de Enzonic. |
 | Sprint 3 Retrospective Summary | Los cambios del 27 y 28 de noviembre se concentraron en usuarios y roles, contactos de clientes, catálogo, alertas, fechas de vencimiento y presentación de reportes. |
 | **Sprint Goal & Technical Stories** |  |
-| **Sprint 4 Goal** | Consolidar las correcciones finales del backend y frontend y documentar las pruebas de rendimiento realizadas durante la semana. |
+| **Sprint 4 Goal** | Consolidar las correcciones finales del backend y frontend y documentar las pruebas de funcionamiento realizadas durante la semana. |
 | Technical Stories seleccionadas | Se continúa el trabajo sobre los módulos del Sprint 3; las correcciones registradas no se presentan como nuevas historias `TS-*`. |
 | Story Points de Technical Stories | No se duplican los 27 Story Points registrados para Sprint 3. No se asigna una nueva estimación a las correcciones en esta plantilla. |
 
@@ -4038,9 +4038,12 @@ Se conserva la matriz de responsables por bounded context empleada en Sprint 3 p
 
 #### 5.2.4.3. Sprint Backlog 4.
 
-El backlog del Sprint 4 reúne las correcciones finales registradas en los repositorios de backend y frontend y la documentación de las pruebas de rendimiento de esta semana. Se mantiene el formato de la tabla del Sprint 3 sin crear nuevas historias técnicas ni sumar nuevamente sus puntos.
+La captura del tablero Sprint Backlog 4 muestra siete tarjetas en Stories, seis tareas en Done y las columnas To-Do, In-Process, To-Review y To-Fix sin tarjetas. El backlog reúne las correcciones finales y las pruebas de funcionamiento; se conserva el formato de la tabla del Sprint 3 sin duplicar sus puntos.
 
-<!-- sprint4-backlog-image: insertar aquí la captura del tablero Sprint 4 proporcionada por el equipo -->
+<div align="center">
+  <img src="report/assets/chapter-05/sprint4-trello-backlog.png" alt="Tablero Trello Sprint Backlog 4 con siete tarjetas Stories y seis tareas Done" width="100%">
+  <p><strong>Figura: Tablero Sprint Backlog 4 de MarketGo.</strong><br><em>Se observan la meta del sprint, siete tarjetas en Stories y seis tareas en Done.</em></p>
+</div>
 
 | Technical Story | Story Points | Alcance técnico planificado | Responsable(s) propuesto(s) según matriz LACX |
 |---|---:|---|---|
@@ -4049,7 +4052,7 @@ El backlog del Sprint 4 reúne las correcciones finales registradas en los repos
 | Ajuste CatalogInventory (sin TS nueva) | — | Códigos de categoría, distinción de lotes y fechas de vencimiento en productos. | Andre Sebastian Quispe Almonacid |
 | Ajuste AlertsNotifications (sin TS nueva) | — | Alertas por vencimiento de inventario y advertencias de stock. | Alexis Calin Torres Huaman |
 | Ajuste Analytics (sin TS nueva) | — | Presentación de las columnas en el reporte PDF. | Equipo MarketLabs |
-| Pruebas de rendimiento (sin TS nueva) | — | Registrar los resultados de las pruebas realizadas durante la semana. | Equipo MarketLabs |
+| Pruebas de funcionamiento (sin TS nueva) | — | Comprobar inicio de sesión, consultas del administrador y exportaciones de inventario. | Equipo MarketLabs |
 | **Total de nuevas Technical Stories** | **—** | **Correcciones de alcance existente, sin duplicar los puntos del Sprint 3.** | **Distribución por aspectos de 5.2.4.2.** |
 
 #### 5.2.4.4. Development Evidence for Sprint Review.
@@ -4070,7 +4073,7 @@ La tabla conserva las columnas del Sprint 3 y registra los commits recientes de 
 
 #### 5.2.4.5. Execution Evidence for Sprint Review.
 
-La revisión de ejecución del Sprint 4 se organiza en los mismos escenarios y columnas del Sprint 3. Los commits de 5.2.4.4 registran los ajustes; las capturas de ejecución y los resultados numéricos de rendimiento se incorporarán con las evidencias del equipo.
+La revisión de ejecución del Sprint 4 conserva las columnas del Sprint 3. En Scalar, el administrador inició sesión y consultó Dashboard, Inventory y Analytics; las cuatro solicitudes devolvieron `200 OK`. Se comprobó además la exportación de inventario a PDF y Excel. De acuerdo con las pruebas de funcionamiento realizadas por el equipo, la aplicación está completamente funcional.
 
 | Escenario | Resultado esperado | Resultado observado | Evidencia |
 |---|---|---|---|
@@ -4078,32 +4081,77 @@ La revisión de ejecución del Sprint 4 se organiza en los mismos escenarios y c
 | Contactos de clientes | Desactivar contactos sin perder su registro y ocultar los inactivos en la vista principal. | Cambios registrados en backend y frontend el 28 de noviembre. | Commits de Profiles y clientes en 5.2.4.4 |
 | Catálogo, inventario y alertas | Mostrar categorías, lotes, vencimientos y advertencias de stock. | Correcciones registradas en el frontend el 28 de noviembre. | Commits de catálogo, productos y alertas en 5.2.4.4 |
 | Reporte PDF | Presentar las columnas sin recortes. | Corrección registrada en el frontend el 28 de noviembre. | Commit de Analytics en 5.2.4.4 |
-| Pruebas de rendimiento | Registrar la ejecución y los resultados de las pruebas de esta semana. | Pruebas realizadas durante la semana, según el equipo; los resultados se documentarán con las capturas. | Capturas de rendimiento facilitadas por el equipo |
+| Dashboard del administrador | Consultar los indicadores de la organización autenticada. | `GET /api/v1/minimarkets/{organizationId}/dashboard` respondió `200 OK`: score 100, stock disponible 401 y 7 requisiciones visibles. | Captura de Scalar incluida debajo |
+| Inventario del administrador | Consultar lotes y existencias de la organización autenticada. | `GET /api/v1/minimarkets/{organizationId}/inventory` respondió `200 OK` con productos, stock, código de lote y vencimiento. | Captura de Scalar incluida debajo |
+| Analytics del administrador | Consultar los indicadores de inventario, mermas y conservación. | `GET /api/v1/minimarkets/{organizationId}/analytics` respondió `200 OK`: inventario total 401, 1 merma registrada y score de conservación 100. | Captura de Scalar incluida debajo |
+| Inicio de sesión IAM | Autenticar al administrador de minimarket. | `POST /api/v1/auth/sign-in` respondió `200 OK` con los datos de la cuenta. | Captura de Scalar incluida debajo |
+| Exportación de inventario | Generar archivos PDF y Excel con los datos de inventario. | La captura muestra el reporte PDF y la hoja Excel con productos, categorías, lotes y stock. | Captura de ambas exportaciones incluida debajo |
+| Pruebas de funcionamiento | Comprobar acceso, consultas del administrador y exportaciones. | Las solicitudes documentadas respondieron `200 OK` y se generaron los archivos PDF y Excel. | Capturas incluidas debajo |
 
-<!-- sprint4-execution-images: insertar aquí las capturas de ejecución y rendimiento -->
+<div align="center">
+  <img src="report/assets/chapter-05/sprint4-scalar-dashboard-admin.png" alt="Scalar: Dashboard de minimarket con respuesta 200 OK para la cuenta administradora" width="90%">
+  <p><strong>Figura: Consulta autenticada del Dashboard.</strong><br><em>La respuesta muestra score 100, 401 unidades disponibles y 7 requisiciones.</em></p>
+</div>
+
+<div align="center">
+  <img src="report/assets/chapter-05/sprint4-scalar-inventory-admin.png" alt="Scalar: Inventory de minimarket con respuesta 200 OK y lotes de productos" width="90%">
+  <p><strong>Figura: Consulta autenticada del inventario.</strong><br><em>La respuesta incluye productos, stock, código de lote y fecha de vencimiento.</em></p>
+</div>
+
+<div align="center">
+  <img src="report/assets/chapter-05/sprint4-scalar-analytics-admin.png" alt="Scalar: Analytics de minimarket con respuesta 200 OK e indicadores" width="90%">
+  <p><strong>Figura: Consulta autenticada de Analytics.</strong><br><em>La respuesta muestra inventario total 401, una merma registrada y score de conservación 100.</em></p>
+</div>
+
+<div align="center">
+  <img src="report/assets/chapter-05/sprint4-scalar-iam-signin-200.png" alt="Scalar: inicio de sesión IAM del administrador con respuesta 200 OK" width="90%">
+  <p><strong>Figura: Inicio de sesión del administrador en Scalar.</strong><br><em>POST /api/v1/auth/sign-in responde 200 OK y presenta los datos de la cuenta autenticada.</em></p>
+</div>
+
+<div align="center">
+  <img src="report/assets/chapter-05/sprint4-export-pdf-excel.png" alt="Exportación del inventario de MarketGo en PDF y Excel" width="90%">
+  <p><strong>Figura: Exportaciones PDF y Excel del inventario.</strong><br><em>Ambos archivos muestran productos, categorías, lotes y existencias del inventario.</em></p>
+</div>
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review.
 
-Los cambios del backend amplían la gestión de usuarios de IAM y ajustan la desactivación de contactos en Profiles. Se conserva el formato de documentación de servicios del Sprint 3. Las respuestas indicadas a continuación corresponden al comportamiento definido en los controladores; las capturas de ejecución del Sprint 4 se agregarán con la evidencia del equipo.
+Los cambios del backend amplían la gestión de usuarios de IAM y ajustan la desactivación de contactos en Profiles. Se conserva el formato de documentación de servicios del Sprint 3. Las capturas de Scalar documentan respuestas `200 OK` de inicio de sesión IAM, Dashboard, Inventory y Analytics para la cuenta administradora.
 
 | Servicio documentado | Método y ruta visibles | Autorización y datos | Respuesta y error verificados | Enlace o captura de documentación |
 |---|---|---|---|---|
+| IAM: inicio de sesión | `POST /api/v1/auth/sign-in` | Correo y contraseña del administrador de minimarket | `200 OK` con usuario autenticado y token | Captura de Scalar en 5.2.4.5 |
 | IAM: miembros | `POST /api/v1/users/members` y `PATCH /api/v1/users/members/{id}` | Solicitudes autenticadas; rol `owner` o `administrator`. Creación con nombre, correo, contraseña y nivel de acceso; actualización con nivel y estado. | En código: `201 Created` al crear, `200 OK` al actualizar; `403` sin rol autorizado. | Commits de IAM en 5.2.4.4 |
 | Profiles: contactos | `GET /api/v1/suppliers/{organizationId}/clients` y `POST /api/v1/suppliers/{organizationId}/clients/{id}/deactivate` | Solicitudes autenticadas de la organización proveedora. | En código: `200 OK` al listar contactos activos y `204 No Content` al desactivar. | Commit de Profiles en 5.2.4.4 |
+| Dashboard | `GET /api/v1/minimarkets/{organizationId}/dashboard` | Bearer de administrador y `organizationId` de su minimarket | `200 OK` con score e indicadores de stock y requisiciones | Captura de Scalar en 5.2.4.5 |
+| Inventory | `GET /api/v1/minimarkets/{organizationId}/inventory` | Bearer de administrador y `organizationId` de su minimarket | `200 OK` con lotes, stock y fechas de vencimiento | Captura de Scalar en 5.2.4.5 |
+| Analytics | `GET /api/v1/minimarkets/{organizationId}/analytics` | Bearer de administrador y `organizationId` de su minimarket | `200 OK` con indicadores de inventario, mermas y conservación | Captura de Scalar en 5.2.4.5 |
 | Servicio de integración frontend | Gestión de usuarios, contactos, catálogo y alertas mediante la aplicación web. | Sesión y organización asociadas al usuario. | Los cambios de interfaz se registran en los commits del frontend. | Commits del frontend en 5.2.4.4 |
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review.
 
-El Sprint 4 utiliza los mismos entornos publicados de MarketGo. La tabla mantiene el formato del Sprint 3 y relaciona cada componente con las correcciones que se revisan.
+El Sprint 4 utiliza los entornos publicados de MarketGo. Las capturas de Enzonic muestran la instancia MySQL 8.4 `marketgo-sql` activa, las tablas de la base `main` y las gráficas de operación del panel. La tabla mantiene el formato del Sprint 3.
 
 | Componente | Plataforma | URL / configuración de Sprint 4 | Evidencia de publicación | Estado verificado |
 |---|---|---|---|---|
 | Landing page | Vercel | https://landing-page-tawny-gamma-97.vercel.app/ | Captura y enlace en 5.4 | URL documentada en 5.1.4 |
 | Frontend Web Application | Vercel | https://front-end-tan-kappa-94.vercel.app/ | Captura del dashboard en 5.2.3.5; commits de correcciones en 5.2.4.4 | Frontend publicado en Vercel |
 | Backend Web Services | Vercel; ejecución local con Kestrel | https://marketgo-backend.vercel.app/; `http://localhost:5262/` | Panel de Vercel en 5.2.3.7; commits de IAM y Profiles en 5.2.4.4 | Backend publicado en Vercel |
-| Base de datos de los Web Services | Enzonic Databases (MySQL 8.4) | Instancia `marketgo-sql` | Capturas del panel en 5.2.3.7 | Instancia activa en la evidencia del Sprint 3 |
+| Base de datos de los Web Services | Enzonic Databases (MySQL 8.4) | Instancia `marketgo-sql`, base `main` | Capturas de conexión, tablas y métricas incluidas debajo | Instancia activa; el panel muestra datos almacenados y métricas de operación |
 
-<!-- sprint4-deployment-images: insertar aquí las capturas actualizadas del despliegue, si el equipo las proporciona -->
+<div align="center">
+  <img src="report/assets/chapter-05/sprint4-enzonic-instance.png" alt="Panel de Enzonic con la instancia marketgo-sql activa y parámetros de conexión" width="90%">
+  <p><strong>Figura: Alojamiento de la base de datos en Enzonic.</strong><br><em>La instancia marketgo-sql aparece activa; se muestran MySQL 8.4 y la base main.</em></p>
+</div>
+
+<div align="center">
+  <img src="report/assets/chapter-05/sprint4-enzonic-tables.png" alt="Tablas de la base main en Enzonic, incluidas products, inventory_items, supply_requests y users" width="90%">
+  <p><strong>Figura: Tablas almacenadas en la base main.</strong><br><em>El panel muestra las tablas del sistema y el historial de migraciones de Entity Framework.</em></p>
+</div>
+
+<div align="center">
+  <img src="report/assets/chapter-05/sprint4-enzonic-metrics.png" alt="Panel de métricas de Enzonic con consultas por segundo, almacenamiento y despertares" width="90%">
+  <p><strong>Figura: Métricas de operación de marketgo-sql.</strong><br><em>Se observan las gráficas de consultas por segundo, almacenamiento y despertares; el punto seleccionado marca 1,49 consultas por segundo a las 02:00.</em></p>
+</div>
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint.
 
