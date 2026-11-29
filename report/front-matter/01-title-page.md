@@ -25,7 +25,7 @@
 
 <br>
 
-**Informe de Trabajo Final - TB1**
+**Informe de Trabajo Final - TB2**
 
 <br>
 
@@ -70,6 +70,6 @@
 
 <br><br>
 
-**Lima, octubre de 2026**
+**Lima, noviembre de 2026**
 
 </div>

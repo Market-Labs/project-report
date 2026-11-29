@@ -1428,5 +1428,14 @@ La landing page de MarketGo presenta los videos **About the Team** y **About the
 
 <div align="center"><img src="assets/chapter-05/about-the-product-and-team.png" alt="Sección de videos About the Team y About the Product en la landing page de MarketGo" width="90%"><br><em>Figura: Videos About the Team y About the Product publicados en la landing page de MarketGo.</em></div>
 
-- **About the Team:** [Ver video](https://www.youtube.com/watch?v=LbMoNAv3fP4).
-- **About the Product:** [Ver video](https://www.youtube.com/watch?v=D0y_F9tcJrs&t=1s).
+**About the Team**
+
+<div align="center"><img src="assets/chapter-05/about-the-team-video.png" alt="Portada del video About the Team de MarketGo" width="75%"><br><em>Figura: Portada del video About the Team.</em></div>
+
+**Enlace:** [https://www.youtube.com/watch?v=LbMoNAv3fP4](https://www.youtube.com/watch?v=LbMoNAv3fP4).
+
+**About the Product**
+
+<div align="center"><img src="assets/chapter-05/about-the-product-video.png" alt="Portada del video About the Product de MarketGo" width="75%"><br><em>Figura: Portada del video About the Product.</em></div>
+
+**Enlace:** [https://www.youtube.com/watch?v=D0y_F9tcJrs&t=1s](https://www.youtube.com/watch?v=D0y_F9tcJrs&t=1s).
