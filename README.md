@@ -86,6 +86,8 @@
 | 1.2.0 | 17/11/2026 | Cáceres Pizarro, Albino Florencio<br>Huaranga Romero, Matias Daniel<br>Merino Ordinola, Winnie Lisbeth<br>Quispe Almonacid, Andre Sebastian<br>Torres Huaman, Alexis Calin | AV2:<br>Registro de Versiones del Informe<br>Project Report Collaboration Insights<br>Student Outcome<br>Capítulos I al IV: artefactos corregidos y mejorados.<br>Capítulo V: 5.2.3. Sprint 3<br>5.2.3.1. Spring Planning 3.<br>5.2.3.2. Aspect Leaders and Collaborators.<br>5.2.3.3. Sprint Backlog 3.<br>5.2.3.4. Development Evidence for Sprint Review.<br>5.2.3.5. Execution Evidence for Sprint Review.<br>5.2.3.6. Services Documentation Evidence for Sprint Review.<br>5.2.3.7. Software Deployment Evidence for Sprint Review.<br>5.2.3.8. Team Collaboration Insights during Sprint.<br>5.3. Validation Interviews.<br>5.3.1. Diseño de Entrevistas.<br>5.3.2. Registro de Entrevistas.<br>5.3.3. Evaluaciones según heurísticas.<br>5.4. Video About-the-Product.<br>Video About-the-Team<br>Conclusiones<br>Bibliografía<br>Anexos. |
 | 1.3.0 | 26/11/2026 | Cáceres Pizarro, Albino Florencio<br>Huaranga Romero, Matias Daniel<br>Merino Ordinola, Winnie Lisbeth<br>Quispe Almonacid, Andre Sebastian<br>Torres Huaman, Alexis Calin | TB2:<br>Registro de Versiones del Informe<br>Project Report Collaboration Insights<br>Student Outcome<br>Capítulos I al V: versión final y evidencias del ciclo de vida del proyecto.<br>5.2.4. Sprint 4.<br>Video About-the-Product y Video About-the-Team: versiones finales.<br>Conclusiones<br>Bibliografía<br>Anexos. |
 
+---
+
 <div style="break-before: page; page-break-before: always;"></div>
 
 # Project Report Collaboration Insights
@@ -228,6 +230,8 @@ La siguiente figura muestra el historial de commits realizados por los integrant
 
 - [Bibliografía](https://github.com/Market-Labs/project-report/blob/main/report/front-matter/99-bibliography.md)
 - [Anexos](https://github.com/Market-Labs/project-report/blob/main/report/annexes/anex-a-raw-data.md)
+
+---
 
 <div style="break-before: page; page-break-before: always;"></div>
 
