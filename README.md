@@ -129,6 +129,32 @@ La siguiente figura muestra el historial de commits realizados por los integrant
 **Figura 4.** Registro de commits realizados por los integrantes del equipo.  
 **Fuente:** GitHub.
 
+Las siguientes capturas de GitHub corresponden al repositorio del informe. Fueron tomadas después de algunas entregas; sus rangos muestran la actividad acumulada o la ventana seleccionada en GitHub, no exclusivamente la actividad de cada hito.
+
+## TB1
+
+Para TB1 se registra la vista Pulse del repositorio y la gráfica de contribuidores. La ventana visible en Pulse comprende del 29 de octubre al 29 de noviembre de 2026.
+
+<div align="center"><img src="report/assets/common/report-insights-tb1.png" alt="GitHub Pulse del project report, captura aportada para TB1" width="90%"><br><em>Figura: GitHub Insights del Project Report para TB1.</em></div>
+
+<div align="center"><img src="report/assets/common/report-contributors-tb1.png" alt="GitHub Contributors del project report, captura aportada para TB1" width="90%"><br><em>Figura: Contributors del Project Report para TB1.</em></div>
+
+## AV2
+
+Para AV2 se registra la vista Pulse del repositorio y la gráfica de contribuidores. La ventana visible en Pulse comprende del 22 al 29 de noviembre de 2026.
+
+<div align="center"><img src="report/assets/common/report-insights-av2.png" alt="GitHub Pulse del project report, captura aportada para AV2" width="90%"><br><em>Figura: GitHub Insights del Project Report para AV2.</em></div>
+
+<div align="center"><img src="report/assets/common/report-contributors-av2.png" alt="GitHub Contributors del project report, captura aportada para AV2" width="90%"><br><em>Figura: Contributors del Project Report para AV2.</em></div>
+
+## TB2
+
+Para TB2 se registra la vista Pulse del repositorio y la gráfica de contribuidores. La ventana visible en Pulse comprende del 22 al 29 de noviembre de 2026.
+
+<div align="center"><img src="report/assets/common/report-insights-tb2.png" alt="GitHub Pulse del project report, captura aportada para TB2" width="90%"><br><em>Figura: GitHub Insights del Project Report para TB2.</em></div>
+
+<div align="center"><img src="report/assets/common/report-contributors-tb2.png" alt="GitHub Contributors del project report, captura aportada para TB2" width="90%"><br><em>Figura: Contributors del Project Report para TB2.</em></div>
+
 ---
 
 # Contenido
@@ -224,6 +250,39 @@ La siguiente figura muestra el historial de commits realizados por los integrant
       - [5.2.1.6. Services Documentation Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5216-services-documentation-evidence-for-sprint-review)
       - [5.2.1.7. Software Deployment Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5217-software-deployment-evidence-for-sprint-review)
       - [5.2.1.8. Team Collaboration Insights during Sprint.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5218-team-collaboration-insights-during-sprint)
+
+    - [5.2.2. Sprint 2](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#522-sprint-2)
+      - [5.2.2.1. Sprint Planning 2.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5221-sprint-planning-2)
+      - [5.2.2.2. Aspect Leaders and Collaborators.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5222-aspect-leaders-and-collaborators)
+      - [5.2.2.3. Sprint Backlog 2.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5223-sprint-backlog-2)
+      - [5.2.2.4. Development Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5224-development-evidence-for-sprint-review)
+      - [5.2.2.5. Execution Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5225-execution-evidence-for-sprint-review)
+      - [5.2.2.6. Services Documentation Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5226-services-documentation-evidence-for-sprint-review)
+      - [5.2.2.7. Software Deployment Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5227-software-deployment-evidence-for-sprint-review)
+      - [5.2.2.8. Team Collaboration Insights during Sprint.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5228-team-collaboration-insights-during-sprint)
+    - [5.2.3. Sprint 3](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#523-sprint-3)
+      - [5.2.3.1. Spring Planning 3.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5231-spring-planning-3)
+      - [5.2.3.2. Aspect Leaders and Collaborators.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5232-aspect-leaders-and-collaborators)
+      - [5.2.3.3. Sprint Backlog 3.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5233-sprint-backlog-3)
+      - [5.2.3.4. Development Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5234-development-evidence-for-sprint-review)
+      - [5.2.3.5. Execution Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5235-execution-evidence-for-sprint-review)
+      - [5.2.3.6. Services Documentation Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5236-services-documentation-evidence-for-sprint-review)
+      - [5.2.3.7. Software Deployment Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5237-software-deployment-evidence-for-sprint-review)
+      - [5.2.3.8. Team Collaboration Insights during Sprint.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5238-team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#524-sprint-4)
+      - [5.2.4.1. Spring Planning 4.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5241-spring-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#5248-team-collaboration-insights-during-sprint)
+  - [5.3. Validation Interviews.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#53-validation-interviews)
+    - [5.3.1. Diseño de Entrevistas.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#531-diseño-de-entrevistas)
+    - [5.3.2. Registro de Entrevistas.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#532-registro-de-entrevistas)
+    - [5.3.3. Evaluaciones según heurísticas.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#533-evaluaciones-según-heurísticas)
+  - [5.4. Video About-the-Product.](https://github.com/Market-Labs/project-report/blob/main/report/14-chapter-05.md#54-video-about-the-product)
 
 - [Conclusiones](https://github.com/Market-Labs/project-report/blob/main/report/15-chapter-06.md#conclusiones)
   - [Conclusiones y recomendaciones.](https://github.com/Market-Labs/project-report/blob/main/report/15-chapter-06.md#conclusiones-y-recomendaciones)
@@ -4410,13 +4469,13 @@ La landing page de MarketGo presenta los videos **About the Team** y **About the
 
 <div align="center"><img src="report/assets/chapter-05/about-the-team-video.png" alt="Portada del video About the Team de MarketGo" width="75%"><br><em>Figura: Portada del video About the Team.</em></div>
 
-**Enlace:** [https://www.youtube.com/watch?v=LbMoNAv3fP4](https://www.youtube.com/watch?v=LbMoNAv3fP4).
+<p style="overflow-wrap:anywhere;word-break:break-all;"><strong>Enlace en Microsoft Stream:</strong><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh">https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh</a></p>
 
 **About the Product**
 
 <div align="center"><img src="report/assets/chapter-05/about-the-product-video.png" alt="Portada del video About the Product de MarketGo" width="75%"><br><em>Figura: Portada del video About the Product.</em></div>
 
-**Enlace:** [https://www.youtube.com/watch?v=D0y_F9tcJrs&t=1s](https://www.youtube.com/watch?v=D0y_F9tcJrs&t=1s).
+<p style="overflow-wrap:anywhere;word-break:break-all;"><strong>Enlace en Microsoft Stream:</strong><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQAnkuVYq3raQ7O2w6aiAtxpAcbgA0GyebgBZ3PAFG-iGjM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BmiGnH">https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQAnkuVYq3raQ7O2w6aiAtxpAcbgA0GyebgBZ3PAFG-iGjM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BmiGnH</a></p>
 
 ---
 

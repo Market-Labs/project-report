@@ -39,3 +39,28 @@ La siguiente figura muestra el historial de commits realizados por los integrant
 **Figura 4.** Registro de commits realizados por los integrantes del equipo.  
 **Fuente:** GitHub.
 
+Las siguientes capturas de GitHub corresponden al repositorio del informe. Fueron tomadas después de algunas entregas; sus rangos muestran la actividad acumulada o la ventana seleccionada en GitHub, no exclusivamente la actividad de cada hito.
+
+## TB1
+
+Para TB1 se registra la vista Pulse del repositorio y la gráfica de contribuidores. La ventana visible en Pulse comprende del 29 de octubre al 29 de noviembre de 2026.
+
+<div align="center"><img src="../assets/common/report-insights-tb1.png" alt="GitHub Pulse del project report, captura aportada para TB1" width="90%"><br><em>Figura: GitHub Insights del Project Report para TB1.</em></div>
+
+<div align="center"><img src="../assets/common/report-contributors-tb1.png" alt="GitHub Contributors del project report, captura aportada para TB1" width="90%"><br><em>Figura: Contributors del Project Report para TB1.</em></div>
+
+## AV2
+
+Para AV2 se registra la vista Pulse del repositorio y la gráfica de contribuidores. La ventana visible en Pulse comprende del 22 al 29 de noviembre de 2026.
+
+<div align="center"><img src="../assets/common/report-insights-av2.png" alt="GitHub Pulse del project report, captura aportada para AV2" width="90%"><br><em>Figura: GitHub Insights del Project Report para AV2.</em></div>
+
+<div align="center"><img src="../assets/common/report-contributors-av2.png" alt="GitHub Contributors del project report, captura aportada para AV2" width="90%"><br><em>Figura: Contributors del Project Report para AV2.</em></div>
+
+## TB2
+
+Para TB2 se registra la vista Pulse del repositorio y la gráfica de contribuidores. La ventana visible en Pulse comprende del 22 al 29 de noviembre de 2026.
+
+<div align="center"><img src="../assets/common/report-insights-tb2.png" alt="GitHub Pulse del project report, captura aportada para TB2" width="90%"><br><em>Figura: GitHub Insights del Project Report para TB2.</em></div>
+
+<div align="center"><img src="../assets/common/report-contributors-tb2.png" alt="GitHub Contributors del project report, captura aportada para TB2" width="90%"><br><em>Figura: Contributors del Project Report para TB2.</em></div>

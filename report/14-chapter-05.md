@@ -1432,10 +1432,10 @@ La landing page de MarketGo presenta los videos **About the Team** y **About the
 
 <div align="center"><img src="assets/chapter-05/about-the-team-video.png" alt="Portada del video About the Team de MarketGo" width="75%"><br><em>Figura: Portada del video About the Team.</em></div>
 
-**Enlace:** [https://www.youtube.com/watch?v=LbMoNAv3fP4](https://www.youtube.com/watch?v=LbMoNAv3fP4).
+<p style="overflow-wrap:anywhere;word-break:break-all;"><strong>Enlace en Microsoft Stream:</strong><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh">https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh</a></p>
 
 **About the Product**
 
 <div align="center"><img src="assets/chapter-05/about-the-product-video.png" alt="Portada del video About the Product de MarketGo" width="75%"><br><em>Figura: Portada del video About the Product.</em></div>
 
-**Enlace:** [https://www.youtube.com/watch?v=D0y_F9tcJrs&t=1s](https://www.youtube.com/watch?v=D0y_F9tcJrs&t=1s).
+<p style="overflow-wrap:anywhere;word-break:break-all;"><strong>Enlace en Microsoft Stream:</strong><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQAnkuVYq3raQ7O2w6aiAtxpAcbgA0GyebgBZ3PAFG-iGjM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BmiGnH">https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQAnkuVYq3raQ7O2w6aiAtxpAcbgA0GyebgBZ3PAFG-iGjM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BmiGnH</a></p>
