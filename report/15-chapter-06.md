@@ -53,3 +53,25 @@
 7. Probar los flujos completos entre frontend, API y base de datos. Empezar por registro e inicio de sesión, creación de proveedores, inventario y seguimiento de pedidos, incluyendo los permisos de cada rol y los mensajes cuando ocurre un error.
 
 8. Aplicar las mejoras encontradas en las entrevistas y la evaluación heurística. Aclarar las diferencias entre planes, facilitar el filtro de productos disponibles, advertir cuando una solicitud supera el stock y unificar las fechas y mensajes que ve cada usuario.
+
+## Video About-the-Team
+
+**About the Team**
+
+<div align="center"><img src="assets/chapter-05/about-the-team-video.png" alt="Portada del video About the Team de MarketGo" width="75%"><br><em>Figura: Portada del video About the Team.</em></div>
+
+<p style="overflow-wrap:anywhere;word-break:break-all;"><strong>Enlace en Microsoft Stream:</strong><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh">https://upcedupe-my.sharepoint.com/:v:/g/personal/u201923820_upc_edu_pe/IQB5guQ38t5OTYNtm-LRmek-AXu4YGnkJGj5vWFf518jcZ0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=BtbNSh</a></p>
+
+**Enlace en YouTube (landing page):** [https://youtu.be/LbMoNAv3fP4](https://youtu.be/LbMoNAv3fP4).
+
+**Duración:** 13:16.
+
+El video presenta a los integrantes de MarketLabs y resume su participación en el desarrollo de MarketGo. La secuencia de intervenciones es la siguiente:
+
+| Integrante | Inicio | Fin |
+|---|---|---|
+| Albino | 00:00:05 | 00:04:01 |
+| Andrés | 00:04:01 | 00:06:57 |
+| Matias | 00:06:57 | 00:08:09 |
+| Alexis | 00:08:10 | 00:09:07 |
+| Winnie | 00:09:08 | 00:13:15 |
