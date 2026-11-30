@@ -1193,10 +1193,17 @@ El Sprint 4 utiliza los entornos publicados de MarketGo. Las capturas de Enzonic
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint.
 
-Los commits de backend y frontend de 5.2.4.4 registran las correcciones recientes que se revisarán en el Sprint 4. Las capturas de GitHub Insights y Contributors se colocarán aquí con el mismo formato de figuras usado en 5.2.3.8.
+Los commits de backend y frontend de 5.2.4.4 registran las correcciones del Sprint 4. Las capturas siguientes corresponden al repositorio **backend** de MarketLabs. GitHub Pulse muestra el periodo del 22 al 29 de noviembre de 2026: cuatro autores, 17 commits en `main`, nueve archivos modificados, 148 líneas añadidas y 58 eliminadas. La vista Contributors presenta la actividad semanal del repositorio en el intervalo de tres meses seleccionado; su gráfico no se limita exclusivamente a Sprint 4.
 
-<!-- sprint4-insights-image: insertar aquí la captura de GitHub Insights -->
-<!-- sprint4-contributors-image: insertar aquí la captura de GitHub Contributors -->
+<div align="center">
+  <img src="assets/chapter-05/sprint4-github-insights-backend.png" alt="GitHub Pulse del repositorio backend del 22 al 29 de noviembre de 2026: cuatro autores y 17 commits" width="90%">
+  <p><strong>Figura: Insights del repositorio backend durante la semana del Sprint 4.</strong><br><em>Pulse registra cuatro autores y 17 commits en main.</em></p>
+</div>
+
+<div align="center">
+  <img src="assets/chapter-05/sprint4-github-contributors-backend.png" alt="GitHub Contributors del repositorio backend con actividad semanal de los últimos tres meses" width="90%">
+  <p><strong>Figura: Contributors del repositorio backend.</strong><br><em>La captura muestra contribuciones semanales a main durante los últimos tres meses.</em></p>
+</div>
 
 ## 5.3. Validation Interviews.
 
@@ -1208,11 +1215,11 @@ Las entrevistas de validación permitieron recoger las opiniones de administrado
 | Elemento | Diseño de la validación |
 |---|---|
 | Objetivo | Evaluar si la propuesta de valor de la landing page se entiende y si los flujos de la aplicación ofrecen información útil para inventario, abastecimiento y atención de pedidos. |
-| Participantes | Dos administradores de minimarket y tres proveedores de productos orgánicos entrevistados previamente durante el Needfinding. |
+| Participantes | Tres administradores de minimarket y tres proveedores de productos orgánicos entrevistados previamente durante el Needfinding. |
 | Modalidad | Interacción con la landing page y la aplicación web, seguida de preguntas sobre claridad, utilidad y facilidad de uso. |
-| Duración | Entrevista N.° 1: 7:17 min; N.° 2: 8:00 min; N.° 4: 3:20 min; N.° 5: 4:59 min; N.° 6: 6:46 min. |
+| Duración | Entrevista N.° 1: 7:17 min; N.° 2: 7:25 min; N.° 3: 9:05 min; N.° 4: 3:20 min; N.° 5: 4:59 min; N.° 6: 6:46 min. |
 | Instrumento | Guía de 12 preguntas por segmento, observación de acciones y dificultades, y registro de respuestas. |
-| Evidencia | Respuestas resumidas, capturas y enlaces de grabación de las cinco entrevistas en 5.3.2. |
+| Evidencia | Respuestas resumidas, capturas y enlaces de grabación de las seis entrevistas en 5.3.2. |
 
 **Recorrido para administradores:** explorar Inicio, información del producto, videos, planes y contacto de la landing; entrar en la aplicación con una cuenta de prueba de administrador; revisar dashboard, inventario, proveedores, solicitudes de abastecimiento y recepción.
 
@@ -1251,7 +1258,7 @@ Las entrevistas de validación permitieron recoger las opiniones de administrado
 
 ### 5.3.2. Registro de Entrevistas.
 
-Se registran cinco entrevistas de validación realizadas con participantes del Needfinding (apartado 2.2.2) el 9 de noviembre de 2026. Los resúmenes siguientes sintetizan sus respuestas. Los números originales de las entrevistas se mantienen para identificar las grabaciones y capturas correspondientes.
+Se registran seis entrevistas de validación realizadas con participantes del Needfinding (apartado 2.2.2) el 9 de noviembre de 2026. Los resúmenes siguientes sintetizan sus respuestas. Los números originales de las entrevistas se mantienen para identificar las grabaciones y capturas correspondientes.
 
 <table style="width:100%; border-collapse:collapse;" border="1">
   <tbody>
@@ -1270,16 +1277,29 @@ Se registran cinco entrevistas de validación realizadas con participantes del N
 <table style="width:100%; border-collapse:collapse;" border="1">
   <tbody>
     <tr><td colspan="4" align="center"><strong>Entrevista N.° 2</strong></td></tr>
-     <tr><td colspan="4" align="center"><img src="assets/chapter-05/evidencias-heuristicas/Interview-Roly.png" alt="Entrevista N.° 2 - Roly Hans Luna" width="600">.</td></tr>
     <tr><td colspan="4" align="center"> <img src="assets/chapter-05/interview_roly_.png" alt="Interview evidence" width="40%"></td></tr>
     <tr><td colspan="2" align="center"><strong>Información del entrevistado</strong></td><td colspan="2" align="center"><strong>Contexto de validación</strong></td></tr>
     <tr><td><strong>Nombre completo</strong></td><td>Roly Hans Luna</td><td><strong>Segmento objetivo</strong></td><td>Administrador de minimarket orgánico</td></tr>
     <tr><td><strong>Edad</strong></td><td>28 años</td><td><strong>Producto validado</strong></td><td>Landing page y Frontend Web Application de MarketGo</td></tr>
-    <tr><td><strong>Ubicación</strong></td><td>San Isidro, Lima</td><td><strong>Duración</strong></td><td>8:00m</td></tr>
+    <tr><td><strong>Ubicación</strong></td><td>San Isidro, Lima</td><td><strong>Duración</strong></td><td>7:25</td></tr>
     <tr><td><strong>Cargo</strong></td><td>Administrador de minimarket orgánico</td><td><strong>Fecha</strong></td><td>9 de noviembre de 2026</td></tr>
-    <tr><td colspan="4"><strong>URL de grabación:</strong> https://youtu.be/yIRWC9GHges</td></tr>
     <tr><td colspan="4"><strong>URL de grabación:</strong> https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231e504_upc_edu_pe/IQDZBOmLa_eIR4mQ4dPi7ROaAcEHAY0buLgJNTCoFkZAWvA?e=fQLSqG&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</td></tr>
     <tr><td colspan="4"><strong>Resumen de la entrevista</strong><br><br>Roly identificó la utilidad de MarketGo para controlar productos perecibles, existencias y pedidos. Valoró la lectura rápida del dashboard, los lotes y vencimientos, las alertas y el estado de las solicitudes; consideró especialmente importante recibir avisos de conservación y vencimiento en el celular. Solicitó mayor claridad sobre los límites de cada plan y demostraciones de uso móvil. Propuso mostrar condiciones de conservación junto al lote, destacar productos próximos a vencer, informar precios, disponibilidad y tiempos de entrega de proveedores, y contemplar recepciones parciales y correcciones de cantidades. Consideraría usar la aplicación si mantiene una experiencia cómoda desde el teléfono y reduce el trabajo manual con Excel y WhatsApp.</td></tr>
+  </tbody>
+</table>
+
+<table style="width:100%; border-collapse:collapse;" border="1">
+  <tbody>
+    <tr><td colspan="4" align="center"><strong>Entrevista N.° 3</strong></td></tr>
+    <tr><td colspan="4" align="center"><img src="assets/chapter-05/validation-interview-03-pedro-gomes.png" alt="Captura de la entrevista de validación con Pedro Gomes" height="350"></td></tr>
+    <tr><td colspan="2" align="center"><strong>Información del entrevistado</strong></td><td colspan="2" align="center"><strong>Contexto de validación</strong></td></tr>
+    <tr><td><strong>Nombre completo</strong></td><td>Pedro Gomes</td><td><strong>Segmento objetivo</strong></td><td>Administrador de minimarket</td></tr>
+    <tr><td><strong>Edad</strong></td><td>38 años</td><td><strong>Producto validado</strong></td><td>Landing page y Frontend Web Application de MarketGo</td></tr>
+    <tr><td><strong>Ubicación</strong></td><td>Santiago de Surco, Lima</td><td><strong>Duración</strong></td><td>9:05</td></tr>
+    <tr><td><strong>Cargo</strong></td><td>Administrador de minimarket</td><td><strong>Fecha</strong></td><td>9 de noviembre de 2026</td></tr>
+    <tr><td><strong>Experiencia</strong></td><td colspan="3">7 años</td></tr>
+    <tr><td colspan="4"><strong>URL de grabación:</strong> <a href="https://youtu.be/yIRWC9GHges">Ver entrevista en YouTube</a></td></tr>
+    <tr><td colspan="4"><strong>Resumen de la entrevista</strong><br><br>Pedro comprendió que MarketGo permite centralizar la gestión de inventarios y pedidos de abastecimiento, actividades que actualmente realiza mediante Excel, WhatsApp y llamadas. Consideró claros el acceso a la aplicación, el dashboard, el inventario, el directorio de proveedores y el seguimiento de solicitudes. Destacó la utilidad del control de stock, lotes y fechas de vencimiento. Sugirió incorporar un video sobre el proceso completo de recepción de productos, detallar las funcionalidades y costos adicionales de cada plan, incluir explicaciones de los indicadores y permitir consultar el historial de movimientos de los lotes y pedidos por proveedor. Asimismo, recomendó diferenciar las alertas urgentes de las informativas y explicar las acciones disponibles según el estado de cada solicitud. Consideraría implementar MarketGo para mejorar la organización del negocio y el seguimiento de sus pedidos de abastecimiento.</td></tr>
   </tbody>
 </table>
 
